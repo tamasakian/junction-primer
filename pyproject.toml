@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jprimer"
+version = "0.1.0"
+description = "Extract CDS, exon-specific CDS, and exon-junction sequences for RT-PCR primer design"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+jprimer = "jprimer.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jprimer"]
